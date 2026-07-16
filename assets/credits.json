@@ -1,0 +1,90 @@
+{
+  "service-diabetes": {
+    "src": "assets/img/service-diabetes.jpg",
+    "title": "2019.03.02 DC People and Places, Washington, DC USA 00548",
+    "creator": "tedeytan",
+    "creator_url": "https://www.flickr.com/photos/22526649@N03",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/22526649@N03/40313621983",
+    "source": "flickr"
+  },
+  "service-tiroides": {
+    "src": "assets/img/service-tiroides.jpg",
+    "title": "This image is taken from Page 55 of Twentieth century practice; an international encyclopedia of modern medical science by leading authorities of Europe and America, v. 21",
+    "creator": "Medical Heritage Library, Inc.",
+    "creator_url": "https://www.flickr.com/photos/144329121@N08",
+    "license": "by-nc-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/144329121@N08/47100022311",
+    "source": "flickr"
+  },
+  "service-obesidad": {
+    "src": "assets/img/service-obesidad.jpg",
+    "title": "Aerobithon - U.S. Army Garrison Humphreys, South Korea - 19 May 2012",
+    "creator": "USAG-Humphreys",
+    "creator_url": "https://www.flickr.com/photos/31687107@N07",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/31687107@N07/7239586200",
+    "source": "flickr"
+  },
+  "service-hormonas": {
+    "src": "assets/img/service-hormonas.jpg",
+    "title": "Endocrine vs. Exocrine",
+    "creator": "Mntrue15",
+    "creator_url": "https://commons.wikimedia.org/w/index.php?title=User:Mntrue15&action=edit&redlink=1",
+    "license": "by-sa",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=40658021",
+    "source": "wikimedia"
+  },
+  "service-osteoporosis": {
+    "src": "assets/img/service-osteoporosis.jpg",
+    "title": "Bones and Brains Seminar at The Pointe",
+    "creator": "The Pointe at Kilpatrick",
+    "creator_url": "https://www.flickr.com/photos/33378547@N08",
+    "license": "by-nc-nd",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/33378547@N08/13912854233",
+    "source": "flickr"
+  },
+  "service-pituitaria": {
+    "src": "assets/img/service-pituitaria.jpg",
+    "title": "Medical Readiness and Training Exercise 15-3",
+    "creator": "US Army Africa",
+    "creator_url": "https://www.flickr.com/photos/36281822@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/36281822@N08/16958932197",
+    "source": "flickr"
+  },
+  "doctor-about": {
+    "src": "assets/img/doctor-about.jpg",
+    "title": "180626-N-AF077-0045",
+    "creator": "U.S. Fleet Forces Command",
+    "creator_url": "https://www.flickr.com/photos/140191733@N05",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/140191733@N05/42160680145",
+    "source": "flickr"
+  },
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "Abandoned Hospital - The Clinic E. (1)",
+    "creator": "janbommes",
+    "creator_url": "https://www.flickr.com/photos/30036111@N04",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/30036111@N04/8941961726",
+    "source": "flickr"
+  }
+}
